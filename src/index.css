@@ -1,0 +1,92 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --surface-canvas: #FAF8F3;
+  --surface-paper: #FFFFFF;
+  --surface-muted: #F2EDE2;
+  --ink-primary: #1C1B18;
+  --ink-secondary: #5C574D;
+  --brand-olive: #2E4735;
+  --brand-olive-hover: #223527;
+  --brand-brown: #7A4B2A;
+  --brand-gold: #B88B44;
+  --border-hairline: rgba(28, 27, 24, 0.1);
+}
+
+html {
+  background-color: var(--surface-canvas);
+  color: var(--ink-primary);
+  scroll-behavior: smooth;
+}
+
+html[lang="ar"] body {
+  font-family: "IBM Plex Sans Arabic", "Noto Sans Arabic", system-ui, sans-serif;
+}
+
+html[lang="ku"] body {
+  font-family: "Noto Sans Arabic", "IBM Plex Sans Arabic", system-ui, sans-serif;
+}
+
+html[lang="en"] body {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.font-display-en {
+  font-family: "Fraunces", Georgia, serif;
+}
+
+html[lang="en"] h1,
+html[lang="en"] h2,
+html[lang="en"] .display-heading {
+  font-family: "Fraunces", Georgia, serif;
+}
+
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] .display-heading {
+  font-family: "IBM Plex Sans Arabic", "Noto Sans Arabic", system-ui, sans-serif;
+}
+
+html[lang="ku"] h1,
+html[lang="ku"] h2,
+html[lang="ku"] .display-heading {
+  font-family: "Noto Sans Arabic", "IBM Plex Sans Arabic", system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Leaflet container styling matching SAMOONTI warm palette */
+.leaflet-container {
+  font-family: inherit;
+  background-color: #EFECE4;
+  z-index: 1;
+}
+
+.samoonti-marker {
+  background: transparent;
+  border: none;
+}
+
+@keyframes subtleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: subtleFadeUp 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up {
+    animation: none;
+  }
+}

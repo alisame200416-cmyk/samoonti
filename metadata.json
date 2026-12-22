@@ -1,0 +1,6 @@
+{
+  "name": "SAMOONTI | صمونتي",
+  "description": "Your Bakery. Your Time. Your Way. A nationwide Iraqi bakery ordering, reservation, and delivery ecosystem in Arabic, English, and Kurdish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
